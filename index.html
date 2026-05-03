@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="style.css">
+        <!--The Font Awesome CDN link allows you to quickly add Font Awesome icons to your website without having to
+         download the icon files-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>Dahboard | Reem Ahmed</title>
+        <!--<meta name="description" content="this is our book store" />-->
+    </head>
+    <body>
+        <div class="menu">
+            <ul>
+                <li class="profile">
+                    <div class="img_pro">
+                        <img src="data:image/jpeg;base64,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" alt="">
+                    </div>
+                    <h2>Reem Ahmed</h2>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-home"></i>
+                        <p>Dashboard</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-user-group"></i>
+                        <p>Clients</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-table"></i>
+                        <p>Products</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-chart-pie"></i>
+                        <p>Charts</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-pen"></i>
+                        <p>Posts</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-star"></i>
+                        <p>Favourite</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-cog"></i>
+                        <p>Settings</p>
+                    </a>
+                </li>
+                <li class="logout">
+                    <a href="#">
+                        <i class="fas fa-sign-out"></i>
+                        <p>Logout</p>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="content">
+            <div class="title">
+                <p>dashboard</p>
+                <i class="fas fa-chart-bar"></i>
+            </div>
+
+            <div class="data-info">
+                <div class="box">
+                    <i class="fas fa-user"></i>
+                    <div class="data-of-box">
+                        <p>user</p>
+                        <span>100</span>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fas fa-pen"></i>
+                    <div class="data-of-box">
+                        <p>posts</p>
+                        <span>7330</span>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fas fa-table"></i>
+                    <div class="data-of-box">
+                        <p>products</p>
+                        <span>30</span>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fas fa-dollar"></i>
+                    <div class="data-of-box">
+                        <p>revenue</p>
+                        <span>$1000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="title">
+                <p>products</p>
+                <i class="fas fa-table"></i>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>product</th>
+                        <th>price</th>
+                        <th>count</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price" >$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                    <tr>
+                        <td>tv</td>
+                        <td><span class="price">$122</span></td>
+                        <td><span class="count">64</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
